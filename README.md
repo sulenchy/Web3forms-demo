@@ -48,4 +48,4 @@ To get this project up and running on your local machine, follow these steps:
 ## Important Links
 
 - **Web3Forms Website:** [https://web3forms.com](https://web3forms.com)
-- **Web3Forms Documentation for React:** [https://docs.web3forms.com/getting-started/framework-guides/react](https://docs.web3forms.com/getting-started/framework-guides/react)
+- **Web3Forms Documentation for React:** [https://docs.web3forms.com/how-to-guides/js-frameworks/react-js)
